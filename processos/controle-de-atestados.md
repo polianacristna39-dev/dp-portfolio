@@ -1,12 +1,12 @@
-# 🩺 Processo: Controle de Atestados Médicos
+# Processo: Controle de Atestados Médicos
 
 > Documentação de rotina de Departamento Pessoal. Exemplo com dados fictícios.
 
-## 🎯 Objetivo
+## Objetivo
 
 Registrar todos os atestados recebidos, garantir o lançamento correto na folha e acompanhar o **índice de absenteísmo** por colaborador, setor e mês.
 
-## 👥 Responsáveis
+## Responsáveis
 
 | Etapa | Responsável |
 |---|---|
@@ -14,7 +14,7 @@ Registrar todos os atestados recebidos, garantir o lançamento correto na folha 
 | Conferência e registro | Departamento Pessoal |
 | Análise dos indicadores | DP + Gestão |
 
-## ⏱️ Prazos
+## Prazos
 
 - O colaborador entrega o atestado em até **48 horas** (ou conforme regulamento interno / CCT).
 - O DP registra no controle no **mesmo dia** do recebimento.
@@ -22,7 +22,7 @@ Registrar todos os atestados recebidos, garantir o lançamento correto na folha 
 
 ---
 
-## 🔄 Passo a passo
+## Passo a passo
 
 ### 1. Recebimento
 - Receber o atestado original (físico ou digital).
@@ -45,7 +45,7 @@ Lançar na planilha com os campos:
 | Dias de afastamento | 2 |
 | Tipo | Atestado médico |
 
-> 🔒 Por sigilo médico, o **CID não é registrado** no controle geral.
+> Por sigilo médico, o **CID não é registrado** no controle geral.
 
 ### 4. Lançamento na folha
 - Informar os dias de afastamento no sistema de folha antes do fechamento do mês.
@@ -56,7 +56,7 @@ Lançar na planilha com os campos:
 
 ---
 
-## 📈 Indicadores acompanhados
+## Indicadores acompanhados
 
 **Índice de absenteísmo por atestado**
 
@@ -69,7 +69,7 @@ Outros acompanhamentos:
 - Colaboradores com maior recorrência no ano
 - Comparativo mês a mês
 
-## ✅ Benefícios do processo
+## Benefícios do processo
 
 - Lançamentos corretos na folha, sem descontos indevidos
 - Histórico organizado para auditorias e fiscalizações
