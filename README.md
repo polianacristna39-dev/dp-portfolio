@@ -1,5 +1,3 @@
-# dp-portfolio
-Portfólio de Departamento Pessoal: processos, planilhas e automações com dados fictícios.
 # 📊 Portfólio de Departamento Pessoal — Poliana Magalhães
 
 Olá! Sou **Poliana Magalhães**, profissional de Departamento Pessoal em Belo Horizonte (MG), formada em **Gestão de Recursos Humanos** (Faculdade Pitágoras, 2019), com mais de nove anos de experiência em liderança no varejo.
