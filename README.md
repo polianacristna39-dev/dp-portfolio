@@ -41,4 +41,4 @@ Competências
 
 Contato
 
-• LinkedIn: seu link aqui
+• LinkedIn: https://www.linkedin.com/in/polliana-magallh%C3%A3es
