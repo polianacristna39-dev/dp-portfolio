@@ -1,44 +1,54 @@
-Portfólio de Departamento Pessoal 
 
-Olá! Sou Poliana Magalhães, profissional de Departamento Pessoal em Belo Horizonte (MG), formada em Gestão de Recursos Humanos (Faculdade Pitágoras, 2019), com mais de nove anos de experiência em liderança no varejo.
+# Portfólio de Departamento Pessoal — Poliana Magalhães
 
-Este repositório reúne modelos de planilhas, documentação de processos e automações que desenvolvi para tornar o DP mais analítico, organizado e estratégico.
+Olá! Sou **Poliana Magalhães**, profissional de Departamento Pessoal em Belo Horizonte (MG), formada em **Gestão de Recursos Humanos** (Faculdade Pitágoras, 2019), com mais de nove anos de experiência em liderança no varejo.
 
-Todos os dados deste repositório são fictícios. Nenhuma informação real de colaboradores ou empresas foi utilizada, em respeito à LGPD (Lei nº 13.709/2018).
+Este repositório reúne **modelos de planilhas, documentação de processos e automações** que desenvolvi para tornar o DP mais **analítico, organizado e estratégico**.
 
-Estrutura
+> **Todos os dados deste repositório são fictícios.** Nenhuma informação real de colaboradores ou empresas foi utilizada, em respeito à LGPD (Lei nº 13.709/2018).
 
-Pasta	O que tem
-processos/	Rotinas de DP documentadas passo a passo
-planilhas/	Modelos de controle com dados fictícios
-automacoes/	Scripts em Python/VBA (em construção)
+---
 
-Projetos
+## Estrutura
 
-Processos documentados
+| Pasta | O que tem |
+|---|---|
+| [`processos/`](processos/) | Rotinas de DP documentadas passo a passo |
+| `planilhas/` | Modelos de controle com dados fictícios (em breve) |
+| `automacoes/` | Scripts em Python/VBA (em breve) |
 
-• Controle de atestados médicos — registro, conferência e indicadores de absenteísmo
+---
 
-Planilhas (em breve)
+## Projetos
 
-• Controle de atestados com dashboard
-• Projeção de 13º salário com encargos
-• Programação anual de férias
-• Orçado x realizado de folha por setor
+### Processos documentados
+- [Controle de atestados médicos](processos/controle-de-atestados.md) — registro, conferência e indicadores de absenteísmo
 
-Automações (em breve)
+### Planilhas (em breve)
+- Controle de atestados com dashboard
+- Projeção de 13º salário com encargos
+- Programação anual de férias
+- Orçado x realizado de folha por setor
 
-• Estudos de Python aplicados à rotina de DP
+### Automações (em breve)
+- Estudos de Python aplicados à rotina de DP
 
-Competências
+---
 
-• Rotinas de Departamento Pessoal (admissão, folha, férias, 13º, benefícios)
-• Conferência de folha de pagamento e encargos
-• Convenção Coletiva de Trabalho (CCT)
-• Excel avançado: fórmulas, tabelas dinâmicas e dashboards
-• Indicadores de RH: absenteísmo, custo de pessoal, orçado x realizado
-• Organização e padronização de processos
+## Competências
 
-Contato
+- Rotinas de Departamento Pessoal (admissão, folha, férias, 13º, benefícios)
+- Conferência de folha de pagamento e encargos
+- Convenção Coletiva de Trabalho (CCT)
+- Excel avançado: fórmulas, tabelas dinâmicas e dashboards
+- Indicadores de RH: absenteísmo, custo de pessoal, orçado x realizado
+- Organização e padronização de processos
 
-• LinkedIn: https://www.linkedin.com/in/polliana-magallh%C3%A3es
+---
+
+## Contato
+
+- LinkedIn: [linkedin.com/in/polliana-magallhães](https://www.linkedin.com/in/polliana-magallh%C3%A3es)
+
+
+
