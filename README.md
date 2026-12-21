@@ -47,7 +47,7 @@ Este repositório reúne **modelos de planilhas, documentação de processos e a
 
 ## 📬 Contato
 
-- LinkedIn:https://www.linkedin.com/in/SEU-PERFIL
+- LinkedIn: [seu link aqui](https://www.linkedin.com/in/SEU-PERFIL)
 
 ---
 
